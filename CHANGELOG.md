@@ -1,3 +1,9 @@
+# Version 29.1.2
+
+## Bugfixes
+
+* Align source file headers with the declared MIT license
+
 # Version 29.1.1
 
 ## Bugfixes
